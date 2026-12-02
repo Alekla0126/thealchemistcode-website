@@ -58,6 +58,14 @@ $is_desktop = $k === 'coder';
   </div>
 </section>
 
+<?php if ($is_desktop) : ?>
+<section class="tac-sec" style="padding-top:20px"><div class="tac-wrap"><div class="tac-ctas">
+  <a class="tac-btn tac-btn-primary" href="https://github.com/Alekla0126/alchemist-coder/releases/latest"><?php tac_e('Descargar última versión', 'Download latest release'); ?></a>
+  <a class="tac-btn tac-btn-line" href="https://github.com/Alekla0126/alchemist-coder"><?php tac_e('Da una estrella en GitHub', 'Star on GitHub'); ?></a>
+  <a class="tac-btn tac-btn-line" href="https://github.com/Alekla0126/alchemist-coder/discussions"><?php tac_e('Comunidad y preguntas', 'Community and questions'); ?></a>
+</div></div></section>
+<?php endif; ?>
+
 <?php if ($features) : ?>
 <section class="tac-sec" style="padding-top:30px">
   <div class="tac-wrap">
@@ -137,7 +145,9 @@ $ld = array(
             'screenshot' => array_map(function ($s) { return $s['src']; }, $shots),
             'url' => get_permalink(),
             'installUrl' => $ios ?: ($play ?: $desk),
-            'sameAs' => array_values(array_filter(array($app['enlaces']['ios'] ?? '', $app['enlaces']['android'] ?? '', $web))),
+            'sameAs' => array_values(array_filter(array($app['enlaces']['ios'] ?? '', $app['enlaces']['android'] ?? '', $web, $is_desktop ? 'https://github.com/Alekla0126/alchemist-coder' : ''))),
+            'downloadUrl' => $is_desktop ? 'https://github.com/Alekla0126/alchemist-coder/releases/latest' : null,
+            'license' => $is_desktop ? 'https://www.gnu.org/licenses/agpl-3.0.html' : null,
             'offers' => array('@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'),
             'author' => array('@type' => 'Organization', 'name' => 'The Alchemist Code', 'url' => home_url('/')),
             'inLanguage' => $lang === 'en' ? 'en' : 'es',
