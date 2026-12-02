@@ -326,3 +326,20 @@ function tac_evt() {
     status_header(204);
     exit;
 }
+
+
+/** Product-specific metadata is generated from the bilingual app catalog, not stale WP fields. */
+function tac_coder_meta($field, $fallback) {
+    if (tac_current_view() !== 'app' || get_post_meta(get_queried_object_id(), 'tac_app', true) !== 'coder') {
+        return $fallback;
+    }
+    $data = tac_apps_content()['coder'][tac_lang()] ?? array();
+    return !empty($data[$field]) && is_string($data[$field]) ? $data[$field] : $fallback;
+}
+add_filter('aioseo_title', function ($title) { return tac_coder_meta('title', $title); });
+add_filter('aioseo_description', function ($description) { return tac_coder_meta('description', $description); });
+add_filter('aioseo_facebook_tags', function ($tags) {
+    if (isset($tags['og:title'])) { $tags['og:title'] = tac_coder_meta('title', $tags['og:title']); }
+    if (isset($tags['og:description'])) { $tags['og:description'] = tac_coder_meta('description', $tags['og:description']); }
+    return $tags;
+});

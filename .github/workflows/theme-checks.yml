@@ -1,0 +1,19 @@
+name: Theme checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: php --version
+      - run: find tac-theme/alchemist-lab-next -name '*.php' -print0 | xargs -0 -n1 php -l
+      - run: python3 -m json.tool tac-theme/alchemist-lab-next/inc/data/apps_contenido.json > /dev/null

@@ -356,10 +356,10 @@
  "coder": {
   "slug": "alchemist-coder",
   "es": {
-   "title": "Alchemist Coder: app gratis para Claude Code y Codex",
-   "description": "App de escritorio gratis y de código abierto para Claude Code, Codex, Gemini CLI y Grok. Sigue cada agente en vivo y busca en todo tu historial.",
-   "h1": "Claude Code, Codex y Gemini CLI en una app de escritorio gratis",
-   "intro": "Alchemist Coder es una app de escritorio gratuita y de código abierto para macOS, Windows y Linux. Reúne tus conversaciones de Claude Code, Codex, Gemini CLI y Grok en un solo lugar: ves cada agente y subagente en vivo, buscas en todo tu historial y automatizas rutinas. La edición Community trabaja con modelos locales y sin cuenta.",
+   "title": "Alchemist Coder — IDE de IA de código abierto",
+   "description": "Crea, publica y haz crecer software con agentes de IA. Workspace gratuito para Claude Code, Codex, indie hackers y vibe coders.",
+   "h1": "Crea, publica y haz crecer software con agentes de IA",
+   "intro": "Alchemist Coder es un espacio de trabajo de escritorio de código abierto para indie hackers, vibe coders y desarrolladores de software con IA en macOS, Windows y Linux. Organiza agentes, observa su navegación web, automatiza rutinas y prepara contenido de marketing. Busca conversaciones de Claude Code, Codex, Gemini CLI y Grok Build. Community ejecuta agentes con modelos locales; los proveedores disponibles dependen de la edición.",
    "features": [
     {
      "t": "Árbol de agentes en vivo",
@@ -374,8 +374,20 @@
      "d": "Describe una rutina con tus palabras y un agente la dibuja como diagrama de flujo que corre con horario y tope de gasto diario."
     },
     {
-     "t": "Código abierto y modelos locales",
-     "d": "Núcleo con licencia AGPL-3.0, sin cuenta, y agentes con Ollama o LM Studio para que tu código no salga de tu equipo."
+     "t": "Una oficina para tus agentes de IA",
+     "d": "Coordina el trabajo entre proyectos, observa las tareas en curso y responde a solicitudes de aprobación."
+    },
+    {
+     "t": "Navegador integrado para agentes",
+     "d": "Sigue la navegación al lado de la conversación, toma el control y separa las sesiones por proyecto."
+    },
+    {
+     "t": "Marketing y lanzamiento",
+     "d": "Prepara publicaciones, fichas de tiendas, guías de marca y calendario editorial junto al desarrollo."
+    },
+    {
+     "t": "Edición Community de código abierto",
+     "d": "Núcleo AGPL-3.0 con modelos locales mediante Ollama o LM Studio. Los servicios externos pueden transmitir datos cuando los utilizas."
     }
    ],
    "keywords": [
@@ -386,14 +398,18 @@
     "agentes de IA para programar",
     "historial de Claude Code",
     "IA para programar de código abierto",
-    "programar con Ollama"
+    "programar con Ollama",
+    "IDE de IA de código abierto",
+    "orquestación de agentes IA",
+    "herramientas para indie hackers",
+    "vibe coding"
    ]
   },
   "en": {
-   "title": "Alchemist Coder: Free Desktop App for Claude Code & Codex",
-   "description": "Free, open-source desktop app for Claude Code, Codex, Gemini CLI and Grok. Follow every agent and subagent live and search your entire history.",
-   "h1": "Claude Code, Codex and Gemini CLI in one free desktop app",
-   "intro": "Alchemist Coder is a free, open-source desktop app for macOS, Windows and Linux. It brings your Claude Code, Codex, Gemini CLI and Grok conversations into one place, so you can follow every agent and subagent live, search your entire history and automate routines. The Community edition runs agents on local models, with no account.",
+   "title": "Alchemist Coder — Open Source AI Coding Workspace",
+   "description": "Build, ship and grow with AI coding agents. Free desktop workspace for Claude Code and Codex, indie hackers and vibe coders.",
+   "h1": "Build, ship and grow with AI coding agents",
+   "intro": "Alchemist Coder is an open-source desktop workspace for indie hackers, vibe coders and AI-native developers on macOS, Windows and Linux. Organize coding agents, watch them browse the web, automate routines and prepare marketing content. Search Claude Code, Codex, Gemini CLI and Grok Build conversations in one place. Community runs agents using local models; provider availability depends on the edition.",
    "features": [
     {
      "t": "A live agent tree",
@@ -408,8 +424,20 @@
      "d": "Describe a routine in plain words and an agent draws it as a flow that runs on a schedule with a daily spending cap."
     },
     {
-     "t": "Open source, local models",
-     "d": "An AGPL-3.0 core, no account, and agents on Ollama or LM Studio so your code never leaves your machine."
+     "t": "An office for your AI agents",
+     "d": "Coordinate work across projects, see what agents are doing and respond to requests for approval."
+    },
+    {
+     "t": "An integrated browser for agents",
+     "d": "Follow browsing alongside a conversation, take control and keep project browsing sessions separate."
+    },
+    {
+     "t": "Marketing and launch workflows",
+     "d": "Prepare posts, store listings, brand guidelines and an editorial calendar alongside development."
+    },
+    {
+     "t": "Open-source Community edition",
+     "d": "An AGPL-3.0 core with local model support through Ollama or LM Studio. External services and network tools may send data when you use them."
     }
    ],
    "keywords": [
@@ -420,7 +448,12 @@
     "AI coding agents",
     "Claude Code history",
     "open-source AI coding tool",
-    "Ollama coding agent"
+    "Ollama coding agent",
+    "open source AI IDE",
+    "AI coding agent workspace",
+    "indie hacker tools",
+    "vibe coding IDE",
+    "AI agent orchestration"
    ]
   },
   "aso_gaps": "No tiene ficha en tiendas, así que su «tienda» es GitHub y la página de descarga: firma y notariza la app para quitar el paso de «Abrir igualmente» y publícala en Homebrew Cask y winget. Los 20 topics de GitHub ya están ocupados; cambia los genéricos (ai-tools, llm) por búsquedas reales como claude-code-gui y codex-cli, y aclara junto a la descarga que Community usa modelos locales y que Pro, con tus propias cuentas, aún no sale."
